@@ -1131,9 +1131,9 @@ def extract_claims(text,trans,excel_list_path):
     
 def main():
     # Your file paths
-    pdf_path = r"D:\Droidal Project  File 1\S AND S HEALTHCARE STRATEGIES\pdf_file\480648.pdf"
+    pdf_path = r"File 1\S AND S HEALTHCARE STRATEGIES\pdf_file\480648.pdf"
    # image_folder_path = r"C:\Users\Praveen.r\Desktop\Droidal Project  File 1\Florida_TEmplate(22)"
-    output_text_file = r"D:\Droidal Project  File 1\S AND S HEALTHCARE STRATEGIES\chat_text\452142.txt"
+    output_text_file = r" File 1\S AND S HEALTHCARE STRATEGIES\chat_text\452142.txt"
     excel_list_path = r"D:\old_apps_\Code_list 1.xlsx"
     save_rotated_images = False 
 
@@ -1230,7 +1230,7 @@ def main():
     final_json["all_transaction_data"].append(transaction_data)
 
     # Save final JSON
-    filepath = r"D:\Droidal Project  File 1\S AND S HEALTHCARE STRATEGIES\final.json"
+    filepath = r" File 1\S AND S HEALTHCARE STRATEGIES\final.json"
     with open(filepath, "w") as json_file:
         json.dump(final_json, json_file, indent=4)
 
